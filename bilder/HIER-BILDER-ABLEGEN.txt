@@ -1,0 +1,18 @@
+Bildmaterial für die Banzhaf-Karriereseite
+==========================================
+
+Einfach alle Fotos in diesen Ordner (bilder/) hochladen – Dateinamen egal.
+Danach ordne ich sie zu und erzeuge die web-optimierten Hero-Zuschnitte:
+
+  bilder/hero.jpg                    allgemeines Hero-Bild (ohne ?stelle=)
+  bilder/hero-kundendienst.jpg       bei ?stelle=kundendienst
+  bilder/hero-anlagenmechaniker.jpg  bei ?stelle=anlagenmechaniker
+
+Querformat, mind. ca. 1600 px breit. Motiv eher rechts – links liegt die
+Textfläche. Fehlt ein Bild, zeigt die Seite den blau-grauen Farbverlauf
+(nie ein kaputtes Bild).
+
+Bereits vorhanden (von banzhaf.de übernommen, unverändert):
+  Logo-ohne-claim.png   Original-Logo (5079 × 2429)
+  banzhaf-logo.png      dasselbe Logo, nur proportional verkleinert (720 px) für die Seite
+  favicon.png           Favicon der Website
