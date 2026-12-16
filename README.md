@@ -12,7 +12,8 @@ Stellen, Benefits, Ablauf, Mid-CTA, Bewerbung, FAQ, Footer).
 ## Inhalt
 
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt nötig)
-- `bilder/` – Logo, Favicon und (nach Upload) die Fotos, siehe `bilder/HIER-BILDER-ABLEGEN.txt`
+- `bilder/` – Logo, Favicon, Fotos und Hero-Zuschnitte (siehe „Bildmaterial")
+- `creatives/` – Meta-Ads-Creatives, Facebook-Profil-/Titelbild, Werbetexte und der Generator `build.mjs`
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
 
 ## Live schalten (GitHub Pages)
@@ -157,6 +158,70 @@ Payload – **jedes Feld genau einmal**:
 
 Beim Kundendienst steht statt `berufserfahrung` das Feld
 `bereitschaftsdienst`.
+
+## Bildmaterial
+
+Alle Fotos sind **Originalfotos von banzhaf.de**: das eigene Team und der
+eigene Betrieb, keine Stockfotos und keine KI-Bilder. Sie liegen unverändert
+in `bilder/`:
+
+| Datei | Motiv | verwendet für |
+|-------|-------|---------------|
+| `foto-kundendienst-heizkessel.jpg` | Monteur am Gas-Heizkessel | Hero Kundendienst, Creative Kundendienst „Stelle" |
+| `foto-monteur-lager.jpg` | Monteur im Banzhaf-Outfit am Materiallager | Hero Anlagenmechaniker, Creative Anlagenmechaniker „Stelle" |
+| `foto-kollegen-lager.jpg` | Zwei Kollegen am Materiallager | Hero allgemein, Creative Anlagenmechaniker „Check" |
+| `foto-banzhaf-pulli.webp` | Rücken mit Banzhaf-Pulli („Für das Leben mit Wasser & Wärme") | Creative Kundendienst „Check" |
+| `foto-team-kicker.jpg` | Team am Kickertisch | Creatives „Benefit", Facebook-Titelbild |
+| `foto-firmensitz-luftbild.jpg`, `foto-planung.jpg` | Firmensitz, Planung im Büro | Reserve |
+
+Web-Zuschnitte für die Seite: `hero.jpg`, `hero-kundendienst.jpg`,
+`hero-anlagenmechaniker.jpg` (1600 × 1200, ca. 260 KB). Auf dem Desktop
+steht das Foto rechts neben dem Text, mobil liegt es abgedunkelt hinter dem
+Text.
+
+Eigene Fotos ergänzen: einfach in `bilder/` legen und in `HERO_IMG`
+(`index.html`) bzw. `foto:` (`creatives/build.mjs`) eintragen.
+
+## Creatives (Meta Ads) + Facebook-Seite
+
+Alles in `creatives/`. Gerendert wird mit **einem** Befehl:
+
+```bash
+NODE_PATH=$(npm root -g) node creatives/build.mjs
+```
+
+Das Skript baut jede Datei aus HTML/CSS im CI der Karriereseite: dieselben
+Farben, dieselben Schriften (Bebas Neue und Roboto Condensed liegen als
+woff2 in `creatives/fonts/`) und das Original-Logo auf weißer Plakette,
+unverändert und nur proportional skaliert. Creatives und Facebook-Bilder
+wirken dadurch als ein Auftritt.
+
+**12 Creatives:** 2 Stellen × 3 Motive × 2 Formate
+
+| Motiv | Ansatz | Kundendienst | Anlagenmechaniker |
+|-------|--------|--------------|-------------------|
+| `stelle` | Emotionaler Claim + Benefits + Qualifikationshürde + „30 Tage Urlaub"-Sticker | „Du bringst die Wärme zurück." | „Alte Heizung raus. Neue rein." |
+| `check` | Qualifizierer: K.-o.-Kriterien als Checkliste (Qualität statt Masse) | „Passt das zu dir?" | „Passt das zu dir?" |
+| `benefit` | Problem → Lösung, alle Benefits im Raster | „~~Chaos im Kundendienst?~~ Bei uns: klare Abläufe." | „~~Leere Versprechungen vom Chef?~~ Bei uns zählt deine Leistung." |
+
+Formate: `4x5` (1080 × 1350) und `9x16` (1080 × 1920). Im 9:16 bleiben oben
+250 px und unten 360 px frei von Kerninhalten, wegen der Stories/Reels-UI.
+
+Dateinamen: `<stelle>-<motiv>-<format>.png`, z. B.
+`kundendienst-stelle-4x5.png`.
+
+**Facebook**
+
+- `facebook-profilbild.png`: 1080 × 1080, Original-Logo mittig auf Weiß.
+  Die Logo-Ecken liegen deutlich innerhalb des runden Zuschnitts.
+- `facebook-titelbild.png`: 1640 × 856. Logo, Claim („Für das Leben mit
+  Wasser & Wärme") und Headline liegen vollständig in der mittigen
+  Sicherheitszone 1092 × 616. Unten rechts ist nur Foto, dort sitzt der
+  Button.
+
+**Werbetexte:** `creatives/werbetexte.md` mit genau 3 Varianten (Benefit
+voran / Berufsbild + Qualifizierer / Problem → Lösung). Jede Variante passt
+zu jedem Creative.
 
 ## Noch zu prüfen
 

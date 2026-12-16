@@ -105,6 +105,12 @@ img{max-width:100%;display:block}
 .hero{position:relative;overflow:hidden;background:var(--brand-900);padding:0}
 .hero__media{position:absolute;inset:0;background-color:#16212a;background-image:var(--grad);background-size:cover;background-position:center}
 .hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,27,35,.4),transparent 60%)}
+/* Desktop: Foto rechts neben der Textfläche, linke Bildkante weich ausgeblendet */
+@media(min-width:821px){
+  .hero:has(.hero__media.has-foto){background:#16212a}
+  .hero__media.has-foto{left:auto;width:auto;max-width:100%;aspect-ratio:4/3;background-size:cover;background-position:center top}
+  .hero__media.has-foto::after{background:linear-gradient(90deg,#16212a 0%,rgba(22,33,42,.75) 14%,rgba(22,33,42,0) 38%),linear-gradient(180deg,rgba(22,33,42,.35) 0%,rgba(22,33,42,0) 20%)}
+}
 /* Eigener Stacking-Kontext: sonst überdeckt .hero__media den Abdunkler
    hinter dem Text (z-index:-1) und der Kontrast bricht ein. */
 .hero .shell{position:relative;z-index:1}
@@ -827,13 +833,15 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d3dde6}
     "kundendienst":      ["bilder/hero-kundendienst.jpg","bilder/hero-kundendienst.jpeg","bilder/hero-kundendienst.webp"],
     "anlagenmechaniker": ["bilder/hero-anlagenmechaniker.jpg","bilder/hero-anlagenmechaniker.jpeg","bilder/hero-anlagenmechaniker.webp"]
   };
+  var heroAnfrage = 0;
   function setHeroBild(key){
     var media = document.getElementById("heroMedia");
     var cands = (key ? HERO_IMG[key] || [] : []).concat(HERO_IMG[""]);
+    var nr = ++heroAnfrage;   /* nur die zuletzt angeforderte Stelle darf das Bild setzen */
     (function tryNext(i){
-      if (i >= cands.length) return;
+      if (i >= cands.length || nr !== heroAnfrage) return;
       var probe = new Image();
-      probe.onload  = function(){ media.style.backgroundImage = "url('" + cands[i] + "')"; };
+      probe.onload  = function(){ if (nr !== heroAnfrage) return; media.style.backgroundImage = "url('" + cands[i] + "')"; media.classList.add("has-foto"); };
       probe.onerror = function(){ tryNext(i+1); };
       probe.src = cands[i];
     })(0);
