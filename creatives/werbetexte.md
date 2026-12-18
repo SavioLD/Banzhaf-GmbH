@@ -1,97 +1,105 @@
-# Werbetexte · Meta Ads · Banzhaf GmbH
+# Werbetexte · Meta Ads · Absender Fachkräfte Kompass
 
-Genau drei Varianten mit unterschiedlichem Ansatz. Jede Variante passt zu
-**jedem** Creative und zu beiden Stellen. Es gibt keine Bezüge auf
-Bildinhalte. Überschrift ≤ 40, Beschreibung ≤ 30 Zeichen (Meta-Empfehlung).
+Passend zu den „Benefit-Hammer“-Creatives in `creatives/fachkraefte-kompass/`.
+Absender ist der **Fachkräfte Kompass**, Banzhaf wird als Partner genannt –
+wie auf den Creatives („Dein neuer Job bei Banzhaf“).
 
-Genannt werden nur die vorgegebenen Benefits und die Voraussetzungen, die
-das Formular auch prüft. So verspricht die Anzeige nichts anderes, als die
-Vorfilterung verlangt.
+Genau drei Varianten mit unterschiedlichem Ansatz. Jede passt zu **jedem**
+Creative und zu beiden Stellen. Es gibt keine Bezüge auf Bildinhalte. Jede nennt die
+Voraussetzungen (Qualität statt Masse).
 
-**Ziel-URL je Kampagne:**
-`https://saviold.github.io/Banzhaf-GmbH/?stelle=kundendienst` bzw.
-`…/?stelle=anlagenmechaniker`
+| Variante | Ansatz |
+|----------|--------|
+| 1 | Benefit voran – greift die Hammer-Zeilen der Creatives auf |
+| 2 | Direkte Ansprache des Berufsbilds + ehrlicher Filter |
+| 3 | Problem → Lösung, mit Wortspiel kalt/warm |
+
+**Emojis mit Funktion:** Jedes Emoji steht für genau eine Sache und dient als
+Anker beim Scrollen (🏖️ Urlaub, 🎄 Weihnachtsgeld, 🚐 Firmenwagen, ⛽ Tankkarte,
+📱 Handy/iPad, 🎓 Weiterbildung, 🛡️ Vorsorge, 👕 Kleidung). 🎯 und 🧭 kommen
+aus der Kompass-Bildsprache. 🥶/🔥 tragen das Heizungs-Wortspiel, ⚠️ markiert den
+ehrlichen Filter, 👉 steht immer vor dem Call-to-Action. Die erste Zeile (in
+Meta vor „Mehr anzeigen“ sichtbar) trägt jeweils den Haken.
+
+**Ziel-URL je Creative** (Groß-/Kleinschreibung beachten):
+- Kundendienst-Creatives → `https://saviold.github.io/Banzhaf-GmbH/?stelle=kundendienst`
+- Anlagenmechaniker-Creatives → `https://saviold.github.io/Banzhaf-GmbH/?stelle=anlagenmechaniker`
 
 ```
 VARIANTE 1
 Primärtext:
-30 Tage Urlaub. Urlaubs- und Weihnachtsgeld. Firmenfahrzeug mit Tankkarte. 🔥
+6 Wochen Urlaub. Du tankst, wir zahlen. 2× im Jahr Extra-Geld. Ja, wirklich. 👇
 
-Die Banzhaf GmbH in Gerstetten ist seit fast 150 Jahren dein Partner rund um Heizung und Sanitär – und wir suchen Verstärkung für unser Heizungsteam:
-🔧 Kundendienstmonteur / Servicetechniker SHK (m/w/d)
-🔧 Anlagenmechaniker SHK – Heizung (m/w/d)
+Wir vom Fachkräfte Kompass haben einen Treffer für Heizungsprofis: Unser Partner Banzhaf in Gerstetten sucht einen Kundendienstmonteur / Servicetechniker SHK und einen Anlagenmechaniker SHK – Heizung (m/w/d).
 
-Das bekommst du bei uns:
-✅ 30 Tage Urlaub
-✅ Urlaubs- und Weihnachtsgeld
-✅ Firmenfahrzeug mit Tankkarte
-✅ Handy und Tablet
-✅ Betriebliche Altersvorsorge und Krankenversicherung
-✅ Arbeitskleidung mit Wäscheservice
-✅ Bezahlte Weiterbildung
-
-Voraussetzung: abgeschlossene Ausbildung als Anlagenmechaniker SHK (im Kundendienst mit Zusatz Servicetechniker – alternativ Elektriker), Führerschein Klasse B und Deutsch in Wort und Schrift.
-
-👉 Jetzt in 60 Sekunden bewerben – ohne Lebenslauf, ohne Anschreiben.
-Überschrift:
-30 Tage Urlaub + Firmenwagen & Tankkarte
-Beschreibung:
-Heizungsjobs in Gerstetten
-
-VARIANTE 2
-Primärtext:
-Du bist SHK-Profi und kennst Heizungsanlagen in- und auswendig? Dann lies weiter. 👇
-
-Bei Banzhaf in Gerstetten suchen wir Fachleute, die ihr Handwerk beherrschen:
-
-🔧 Kundendienstmonteur / Servicetechniker SHK (m/w/d)
-Du wartest Gas-, Öl- und Holzheizungen, Wärmepumpen und Solaranlagen, behebst Störungen und nimmst Anlagen in Betrieb. Bereitschaftsdienst im Wechsel mit Kollegen.
-
-🔧 Anlagenmechaniker SHK – Heizung (m/w/d)
-Du demontierst alte Heizanlagen, installierst neue bis zur Inbetriebnahme und montierst Heizkörper, Fußboden- und Deckenheizungen.
-
-Das musst du mitbringen:
-✔️ Abgeschlossene Ausbildung als Anlagenmechaniker SHK (Kundendienst: mit Zusatz Servicetechniker – alternativ Elektriker)
-✔️ Für die Montage: mindestens 5 Jahre Berufserfahrung
-✔️ Führerschein Klasse B
-✔️ Deutsch in Wort und Schrift
-➕ Kälteschein? Top – aber kein Muss.
-
-Dafür gibt's 30 Tage Urlaub, Urlaubs- und Weihnachtsgeld und ein Firmenfahrzeug mit Tankkarte.
-
-👉 Kurzbewerbung in 60 Sekunden.
-Überschrift:
-SHK-Profi? Dann sollten wir reden.
-Beschreibung:
-Kundendienst & Montage (m/w/d)
-
-VARIANTE 3
-Primärtext:
-Ständig ins kalte Wasser geworfen? Im Betrieb geht's drunter und drüber? Und das letzte Lob vom Chef … wann war das eigentlich? 🤔
-
-Bei der Banzhaf GmbH in Gerstetten läuft das anders:
-✅ Klare Abläufe und eine strukturierte Einarbeitung
-✅ Kunden in der Region, im Umkreis von ca. 50 km
-✅ Ein Team, das sich duzt und gegenseitig den Rücken stärkt
-
-Dazu: 30 Tage Urlaub, Urlaubs- und Weihnachtsgeld, Firmenfahrzeug mit Tankkarte, Handy und Tablet, betriebliche Altersvorsorge und Krankenversicherung, Arbeitskleidung mit Wäscheservice und bezahlte Weiterbildung.
-
-Wir suchen:
-🔧 Kundendienstmonteur / Servicetechniker SHK (m/w/d)
-🔧 Anlagenmechaniker SHK – Heizung (m/w/d)
+Das steckt drin:
+🏖️ 30 Tage Urlaub – plus Urlaubsgeld
+🎄 Weihnachtsgeld on top
+🚐 Firmenwagen (Sprinter oder VW Bulli) – ⛽ Tankkarte inklusive
+📱 Firmenhandy + iPad, das iPad auch privat
+🎓 500 € Weiterbildungsbudget – jedes Jahr
+🛡️ Betriebliche Altersvorsorge + Krankenversicherung
+👕 Arbeitskleidung mit Wäscheservice
 
 Voraussetzung: abgeschlossene Ausbildung als Anlagenmechaniker SHK (Kundendienst: mit Zusatz Servicetechniker – alternativ Elektriker; Montage: mindestens 5 Jahre Erfahrung), Führerschein Klasse B und Deutsch in Wort und Schrift.
 
 👉 Jetzt in 60 Sekunden bewerben – ganz ohne Lebenslauf.
 Überschrift:
-Schluss mit Chaos – Jobs bei Banzhaf
+6 Wochen Urlaub + Firmenwagen 🚐
 Beschreibung:
-Fast 150 Jahre in Gerstetten
+Heizungsjobs in Gerstetten
+
+VARIANTE 2
+Primärtext:
+Du bist SHK-Profi und Heizungen sind dein Ding? 🔥
+Dann haben wir einen Treffer für dich. 🎯
+
+Bei unserem Partner Banzhaf in Gerstetten sind zwei Stellen frei:
+
+🛠️ Kundendienstmonteur / Servicetechniker SHK (m/w/d)
+Du wartest Gas-, Öl- und Holzheizungen, Wärmepumpen und Solaranlagen, behebst Störungen und nimmst Anlagen in Betrieb. Bereitschaftsdienst im Wechsel mit Kollegen.
+
+🔧 Anlagenmechaniker SHK – Heizung (m/w/d)
+Alte Heizanlage raus, neue rein – bis zur Inbetriebnahme. Dazu Heizkörper, Fußboden- und Deckenheizung und Heizungswasseraufbereitung.
+
+⚠️ Ehrlich vorab – ohne das geht's nicht:
+✅ Ausbildung als Anlagenmechaniker SHK (Kundendienst: + Servicetechniker oder alternativ Elektriker)
+✅ Für die Montage: mindestens 5 Jahre Berufserfahrung
+✅ Führerschein Klasse B
+✅ Deutsch in Wort und Schrift
+➕ Kälteschein? Top – aber kein Muss.
+
+Dafür gibt's 30 Tage Urlaub, Urlaubs- und Weihnachtsgeld, einen Firmenwagen mit Tankkarte und 500 € Weiterbildung pro Jahr.
+
+👉 Kurzbewerbung in 60 Sekunden – wir melden uns persönlich.
+Überschrift:
+SHK-Profi? Hier ist dein Treffer 🎯
+Beschreibung:
+5 Fragen · kein Lebenslauf
+
+VARIANTE 3
+Primärtext:
+Ständig ins kalte Wasser geworfen, im Betrieb nur Chaos – und das letzte Lob vom Chef … wann war das eigentlich? 🥶
+
+Zeit für einen Job, der dich nicht kalt lässt. 🔥
+
+Bei unserem Partner Banzhaf in Gerstetten – seit fast 150 Jahren für Heizung und Sanitär – erwartet dich:
+🧭 klare Abläufe und eine strukturierte Einarbeitung
+🤝 ein Team, das sich duzt und sich gegenseitig den Rücken stärkt
+📍 Kunden in der Region, im Umkreis von ca. 50 km
+🏖️ 30 Tage Urlaub + Urlaubs- und Weihnachtsgeld
+🚐 Firmenwagen mit Tankkarte, Handy und iPad
+
+Gesucht: Kundendienstmonteur / Servicetechniker SHK und Anlagenmechaniker SHK – Heizung (m/w/d). Voraussetzung ist eine abgeschlossene Ausbildung als Anlagenmechaniker SHK (Kundendienst: mit Zusatz Servicetechniker – alternativ Elektriker; Montage: mindestens 5 Jahre Erfahrung), dazu Führerschein Klasse B und Deutsch in Wort und Schrift.
+
+👉 Jetzt wechseln – in 60 Sekunden, ohne Lebenslauf.
+Überschrift:
+Job lässt dich kalt? Dieser nicht. 🔥
+Beschreibung:
+SHK-Jobs in Gerstetten
 ```
 
-Ansätze: **1** Benefit voran · **2** direkte Ansprache des Berufsbilds +
-Qualifizierer · **3** Problem → Lösung.
-
-Die Aussagen in Variante 3 (klare Abläufe, strukturierte Einarbeitung,
-Umkreis ca. 50 km, Duz-Kultur) stammen von den Karriere- und Stellenseiten
-auf banzhaf.de.
+**Herkunft:** Benefits laut Vorgabe des Kunden. Die Details – 500 € Weiterbildung pro
+Jahr, iPad auch privat, Sprinter oder VW Bulli, „on top“, klare Abläufe,
+strukturierte Einarbeitung, Duz-Kultur, Umkreis ca. 50 km, seit fast 150 Jahren –
+stehen so auf banzhaf.de. „6 Wochen“ = 30 Urlaubstage bei 5-Tage-Woche.
