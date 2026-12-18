@@ -229,35 +229,40 @@ zu jedem Creative.
 NODE_PATH=$(npm root -g) node creatives/build-fk.mjs
 ```
 
+**Download:** `creatives/Banzhaf-Meta-Creatives.zip` – alle 24 Creatives, je
+Format ein Ordner (`Story_1080x1920/`, `Post_1080x1350/`, `Quer_1910x1000/`),
+sprechende Dateinamen, z. B. `Banzhaf_Kundendienst_1-Treffer_Story_1080x1920.png`.
+Der Build legt das ZIP jedes Mal neu an.
+
 Design von Ländle Digital / der-fachkraefte-kompass.com statt Banzhaf-CI:
-Nachtblau `#0F1B2D`, Blau `#2B59C3`, Hellblau `#7FA2F0`, Schrift Plus Jakarta
-Sans (woff2 in `creatives/fonts/`), Orbit-Linien, Fotokarten mit versetztem
-Rahmen, „Neuer Treffer“-Karten, Hellblau-CTA. Logo:
-`bilder/fachkraefte-kompass-logo-weiss.svg` (Original-Wortmarke, aus dem
-Streicher-Plast-Projekt). Von Banzhaf stammen **nur die Fotos**.
+Nachtblau `#0F1B2D`, Blau `#2B59C3`, Hellblau `#7FA2F0`, Kompass-Grün
+`#3CCF91`, Schrift Plus Jakarta Sans (woff2 in `creatives/fonts/`),
+Orbit-Linien, Fotokarten, „Neuer Treffer“-Karten, Original-Wortmarke
+`bilder/fachkraefte-kompass-logo-weiss.svg`. Von Banzhaf stammen **nur die
+Fotos**.
 
-Die Benefits sind bewusst die Hauptdarsteller: weiße Benefit-Karten, die
-aus dem Nachtblau herausspringen, ein „30 Tage Urlaub“-Stempel und im Motiv
-„Paket“ eine riesige „30“ plus alle weiteren 8 Benefits.
+Laut gemacht: vollflächige Fotos, schräge Benefit-Sticker („30 Tage Urlaub“,
+„2× Extra-Geld – Urlaubs- + Weihnachtsgeld“, „Firmenwagen + Tankkarte“),
+Marker-Highlight in jeder Headline, riesige „30“, Vergleichstabelle.
 
-**18 Creatives** in `creatives/fachkraefte-kompass/`: 2 Stellen × 3 Motive × 3 Formate
+**24 Creatives** in `creatives/fachkraefte-kompass/`: 2 Stellen × 4 Motive × 3 Formate
 
-| Motiv | Ansatz | Hintergrund |
-|-------|--------|-------------|
-| `treffer` | „Kundendienstmonteur SHK? / Anlagenmechaniker SHK? Hier ist dein Treffer.“ + Stempel „30 Tage Urlaub“ + 4 Benefit-Karten | Nachtblau |
-| `paket` | Benefit-first: riesige „30 Tage Urlaub.“ + „Und das gibt's obendrauf“ mit allen 8 weiteren Benefits | Blau (sticht im Feed heraus) |
-| `check` | Qualifizierer „Passt das zu dir? 3× / 4× Ja? Bewirb dich.“ + K.-o.-Kriterien + „Dafür bekommst du“ | Nachtblau |
+| Nr. | Motiv | Ansatz |
+|-----|-------|--------|
+| 1 | `treffer` | Foto vollflächig, 3 Benefit-Sticker, „Kundendienstmonteur SHK? / Anlagenmechaniker SHK? Hier ist **dein Treffer.**“ |
+| 2 | `paket` | Blauer Hintergrund, riesige „30 Tage **Urlaub.**“ + „Und das gibt's obendrauf“ mit allen 8 weiteren Benefits |
+| 3 | `vergleich` | „Hast du das alles? **Bei Banzhaf schon.**“ – Tabelle mit allen 9 Benefits: Dein Job „?“ vs. Banzhaf ✓ |
+| 4 | `check` | Qualifizierer „Passt das zu dir? **3× / 4× Ja?** Bewirb dich.“ + K.-o.-Kriterien + Benefit-Sticker |
 
-Formate: `story` 1080 × 1920 (Text nur zwischen 270 und 1540 px), `post`
-1080 × 1350, `quer` 1910 × 1000. Dateinamen: `<stelle>-<motiv>-<format>.png`,
-z. B. `kundendienst-paket-story.png`.
+Formate: Story 1080 × 1920 (Text nur zwischen 270 und 1540 px), Post
+1080 × 1350, Quer 1910 × 1000.
 
 Der Build prüft automatisch: nichts läuft über, Abstand zum Rand, kein
-abgeschnittener Text, Story-Text in der Safe Zone – bei einem Fehler bricht
-er ab.
+abgeschnittener Text, Story-Text in der Safe Zone, Sticker überdecken sich
+nicht – bei einem Fehler bricht er ab.
 
 Jedes Motiv nennt die Hürde (Ausbildung bzw. Ausbildung + 5 Jahre
-Erfahrung) – Qualität statt Masse.
+Erfahrung) im Button oder als Checkliste – Qualität statt Masse.
 
 ## Noch zu prüfen
 
