@@ -223,7 +223,7 @@ Dateinamen: `<stelle>-<motiv>-<format>.png`, z. B.
 voran / Berufsbild + Qualifizierer / Problem → Lösung). Jede Variante passt
 zu jedem Creative.
 
-## Meta-Creatives im Fachkräfte-Kompass-Stil
+## Meta-Creatives „Benefit-Hammer“ im Fachkräfte-Kompass-Stil
 
 ```bash
 NODE_PATH=$(npm root -g) node creatives/build-fk.mjs
@@ -231,38 +231,35 @@ NODE_PATH=$(npm root -g) node creatives/build-fk.mjs
 
 **Download:** `creatives/Banzhaf-Meta-Creatives.zip` – alle 24 Creatives, je
 Format ein Ordner (`Story_1080x1920/`, `Post_1080x1350/`, `Quer_1910x1000/`),
-sprechende Dateinamen, z. B. `Banzhaf_Kundendienst_1-Treffer_Story_1080x1920.png`.
-Der Build legt das ZIP jedes Mal neu an.
+z. B. `Banzhaf_Kundendienst_2-Du-tankst-wir-zahlen_Story_1080x1920.png`.
 
-Design von Ländle Digital / der-fachkraefte-kompass.com statt Banzhaf-CI:
-Nachtblau `#0F1B2D`, Blau `#2B59C3`, Hellblau `#7FA2F0`, Kompass-Grün
-`#3CCF91`, Schrift Plus Jakarta Sans (woff2 in `creatives/fonts/`),
-Orbit-Linien, Fotokarten, „Neuer Treffer“-Karten, Original-Wortmarke
-`bilder/fachkraefte-kompass-logo-weiss.svg`. Von Banzhaf stammen **nur die
-Fotos**.
+**Prinzip:** ein Benefit pro Creative – riesig, konkret, automatisch auf
+volle Breite gesetzt. Dahinter das Banzhaf-Foto vollflächig, darunter die
+übrigen Benefits als Karten und ein grüner CTA.
 
-Laut gemacht: vollflächige Fotos, schräge Benefit-Sticker („30 Tage Urlaub“,
-„2× Extra-Geld – Urlaubs- + Weihnachtsgeld“, „Firmenwagen + Tankkarte“),
-Marker-Highlight in jeder Headline, riesige „30“, Vergleichstabelle.
+| Nr. | Motiv | Hammer-Zeile | Unterzeile |
+|-----|-------|--------------|------------|
+| 1 | `urlaub` | **6 WOCHEN URLAUB.** | 30 Tage Urlaub im Jahr – und Urlaubsgeld obendrauf |
+| 2 | `tanken` | **DU TANKST. WIR ZAHLEN.** | Firmenwagen mit Tankkarte – Sprinter oder VW Bulli |
+| 3 | `geld` | **2× IM JAHR EXTRA-GELD.** | Urlaubsgeld UND Weihnachtsgeld – on top zum Gehalt |
+| 4 | `alles` | **DAS ALLES KRIEGST DU.** | Kassenbon mit allen 9 Benefits + „Lebenslauf nötig: NEIN · 60 Sek.“ |
 
-**24 Creatives** in `creatives/fachkraefte-kompass/`: 2 Stellen × 4 Motive × 3 Formate
+Je Stelle (Kundendienst, Anlagenmechaniker) in Story 1080 × 1920 (Text nur
+zwischen 270 und 1540 px), Post 1080 × 1350 und Quer 1910 × 1000 = 24
+Dateien in `creatives/fachkraefte-kompass/`.
 
-| Nr. | Motiv | Ansatz |
-|-----|-------|--------|
-| 1 | `treffer` | Foto vollflächig, 3 Benefit-Sticker, „Kundendienstmonteur SHK? / Anlagenmechaniker SHK? Hier ist **dein Treffer.**“ |
-| 2 | `paket` | Blauer Hintergrund, riesige „30 Tage **Urlaub.**“ + „Und das gibt's obendrauf“ mit allen 8 weiteren Benefits |
-| 3 | `vergleich` | „Hast du das alles? **Bei Banzhaf schon.**“ – Tabelle mit allen 9 Benefits: Dein Job „?“ vs. Banzhaf ✓ |
-| 4 | `check` | Qualifizierer „Passt das zu dir? **3× / 4× Ja?** Bewirb dich.“ + K.-o.-Kriterien + Benefit-Sticker |
+Stil von Ländle Digital / der-fachkraefte-kompass.com: Nachtblau `#0F1B2D`,
+Blau `#2B59C3`, Hellblau `#7FA2F0`, Kompass-Grün `#3CCF91`, Plus Jakarta
+Sans, „Neuer Treffer“-Karte, Original-Wortmarke. Von Banzhaf nur die Fotos.
 
-Formate: Story 1080 × 1920 (Text nur zwischen 270 und 1540 px), Post
-1080 × 1350, Quer 1910 × 1000.
+**Herkunft der Details:** Die Benefits stammen aus der Vorgabe des Kunden.
+Die konkreten Details – 500 € Weiterbildungsbudget pro Jahr, iPad auch zur
+privaten Nutzung, Sprinter oder VW Bulli, „on top“, unbefristet nach der
+Probezeit – stehen so auf den Karriere- und Stellenseiten von banzhaf.de.
+„6 Wochen“ = 30 Urlaubstage bei einer 5-Tage-Woche.
 
 Der Build prüft automatisch: nichts läuft über, Abstand zum Rand, kein
-abgeschnittener Text, Story-Text in der Safe Zone, Sticker überdecken sich
-nicht – bei einem Fehler bricht er ab.
-
-Jedes Motiv nennt die Hürde (Ausbildung bzw. Ausbildung + 5 Jahre
-Erfahrung) im Button oder als Checkliste – Qualität statt Masse.
+abgeschnittener Text, Story-Text in der Safe Zone.
 
 ## Noch zu prüfen
 
